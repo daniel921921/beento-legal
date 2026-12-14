@@ -57,6 +57,16 @@ nav{font-size:15px;color:var(--muted);margin-bottom:24px}nav a{margin-right:14px
 <td>Shown with the stop</td>
 </tr>
 <tr>
+<td>A profile photo</td>
+<td>Optional</td>
+<td>Shown beside your name to people who can see your profile, <strong>only after the automatic safety check approves it</strong>. Until then they see your initial. Location and camera data are stripped on your phone first</td>
+</tr>
+<tr>
+<td>Hearts you give</td>
+<td>When you heart a stop</td>
+<td>The person who posted the stop sees it was you; anyone else who can see the stop sees only the count</td>
+</tr>
+<tr>
 <td><strong>Private places</strong> you save: a name and an exact point</td>
 <td>When you make one</td>
 <td>You see the exact point. Followers see only the name and an approximate area, never the point</td>
@@ -106,6 +116,21 @@ nav{font-size:15px;color:var(--muted);margin-bottom:24px}nav a{margin-right:14px
 <td>Each time the app starts</td>
 <td>To know whether a fix has reached you. Only the latest is kept</td>
 </tr>
+<tr>
+<td><strong>Whether you were near the place</strong> when you logged a stop: a yes or no</td>
+<td>Each stop</td>
+<td>Worked out on your phone, from your phone&#39;s location (or, for a stop logged from a photo, the photo&#39;s own location) compared with the place. <strong>Only the yes or no is stored; the location itself is not.</strong> It is never shown to anyone, including you, and helps us spot made-up stops</td>
+</tr>
+<tr>
+<td><strong>Your phone&#39;s push address and time zone</strong></td>
+<td>Only if you turn notifications on</td>
+<td>To send you notifications, and to keep them quiet from 10 p.m. to 8 a.m. where you are. Removed when you sign out</td>
+</tr>
+<tr>
+<td>When you last opened Activity</td>
+<td>When you open it</td>
+<td>To mark what is new</td>
+</tr>
 </tbody></table>
 <p>Apple may share crash reports with us through TestFlight if you allow it in your phone&#39;s settings.</p>
 <h3>Things we do not collect</h3>
@@ -127,12 +152,12 @@ nav{font-size:15px;color:var(--muted);margin-bottom:24px}nav a{margin-right:14px
 </tr>
 <tr>
 <td><strong>OpenAI</strong></td>
-<td><strong>Photos, notes and private-place names you post</strong></td>
+<td><strong>Photos, notes and private-place names you post, your profile photo, and your name and username</strong></td>
 <td>Checks them automatically against our <a href="content-policy.html">Content and Safety Policy</a> before anyone else sees them</td>
 </tr>
 <tr>
 <td><strong>Mapbox</strong></td>
-<td>Your location while you add a stop, and what you type into place search</td>
+<td>Your location while you add a stop, what you type into place search, and for a stop logged from a photo, that photo&#39;s location rounded to about 100 m</td>
 <td>Finds the places near you</td>
 </tr>
 <tr>
@@ -142,8 +167,13 @@ nav{font-size:15px;color:var(--muted);margin-bottom:24px}nav a{margin-right:14px
 </tr>
 <tr>
 <td><strong>Expo</strong></td>
-<td>Your device and app version</td>
-<td>Delivers app updates</td>
+<td>Your device and app version; if you turn notifications on, your phone&#39;s push address and the words of each notification (who did what, at which place)</td>
+<td>Delivers app updates, and passes notifications to Apple</td>
+</tr>
+<tr>
+<td><strong>Apple (push notifications)</strong></td>
+<td>The words of each notification, through Expo</td>
+<td>Shows them on your phone</td>
 </tr>
 <tr>
 <td><strong>Resend and Google (Gmail)</strong></td>
@@ -151,7 +181,8 @@ nav{font-size:15px;color:var(--muted);margin-bottom:24px}nav a{margin-right:14px
 <td>Emails us that a report needs review</td>
 </tr>
 </tbody></table>
-<p><strong>The OpenAI line is the easiest to miss: every photo, note and private-place name you post goes to an automated safety check before anyone else can see it.</strong></p>
+<p><strong>The OpenAI line is the easiest to miss: every photo, note and private-place name you post, and your profile photo, name and username, go to an automated safety check before anyone else can see them.</strong> A name that fails is replaced with &quot;BeenTo member&quot; and a person at BeenTo reviews it.</p>
+<p>Opening hours, websites and short descriptions on place pages come from OpenStreetMap and Wikipedia, loaded once into our own database. Nothing about you is sent to either.</p>
 <h3>We do not sell your data</h3>
 <p>Not to advertisers, data brokers, or anyone else. Under California law this includes &quot;sharing&quot; for cross-context advertising, which we also do not do.</p>
 <h2>Who can see what you post</h2>
@@ -169,6 +200,10 @@ nav{font-size:15px;color:var(--muted);margin-bottom:24px}nav a{margin-right:14px
 <tr>
 <td>A stop with the default setting</td>
 <td>People who follow you</td>
+</tr>
+<tr>
+<td>The same stops, if you turn on <strong>Public profile</strong> (off unless you turn it on)</td>
+<td>Anyone signed in to BeenTo, once each day ends, for example when they look at your city in Explore. Never a stop at a private place</td>
 </tr>
 <tr>
 <td><strong>A day while it is still happening</strong></td>
@@ -190,6 +225,22 @@ nav{font-size:15px;color:var(--muted);margin-bottom:24px}nav a{margin-right:14px
 <td>A report you file</td>
 <td>Only us. Never the person reported</td>
 </tr>
+<tr>
+<td>Your profile photo</td>
+<td>Whoever can see your profile, once the check approves it</td>
+</tr>
+<tr>
+<td>A heart you give</td>
+<td>The person who posted the stop sees your name; others who can see the stop see only the count</td>
+</tr>
+<tr>
+<td>Who stole your day</td>
+<td><strong>Nobody, ever.</strong> You see how many people did, never who</td>
+</tr>
+<tr>
+<td>A picture of your day you share</td>
+<td>Only whoever you send it to. It is made on your phone, never carries prices or notes, and BeenTo does not keep a copy</td>
+</tr>
 </tbody></table>
 <p><strong>Blocking is absolute.</strong> A blocked person cannot see your stops through any route: not your profile, the map, or search.</p>
 <h2>How long we keep things</h2>
@@ -200,7 +251,7 @@ nav{font-size:15px;color:var(--muted);margin-bottom:24px}nav a{margin-right:14px
 </ul>
 <p><strong>One thing deletion cannot undo:</strong> if someone stole your day before you deleted it, their copy stays in their plans. It keeps the place names and drops your name, photos, note and answer.</p>
 <h2>Your choices</h2>
-<p><strong>In the app:</strong> change any stop between &quot;Only you&quot; and followers, hide or show a whole day, make your profile private, delete any stop or photo, revoke location permission in your phone&#39;s settings (you can still search for places by typing), and <strong>delete your account and everything in it</strong> from Settings.</p>
+<p><strong>In the app:</strong> change any stop between &quot;Only you&quot; and followers, hide or show a whole day, make your profile private or public, delete any stop or photo, add or remove a profile photo, turn each kind of notification on or off (or all of them, in your phone&#39;s settings), revoke location permission in your phone&#39;s settings (you can still search for places by typing), and <strong>delete your account and everything in it</strong> from Settings.</p>
 <p><strong>By email to <code>beenToSupport@gmail.com</code>:</strong> ask for a copy of your data, a correction, or what we hold about you. We answer within 30 days.</p>
 <p><strong>If you live in California:</strong> you have these rights whether or not the CCPA currently applies to us. Precise location is &quot;sensitive personal information&quot; under California law; we use it only to suggest the place you are at and to place your pin, never to build a profile of your movements.</p>
 <h2>Where BeenTo is offered</h2>
@@ -213,5 +264,5 @@ nav{font-size:15px;color:var(--muted);margin-bottom:24px}nav a{margin-right:14px
 <p>If we change this materially (new data, a new company receiving it, a new purpose) we will tell you in the app before it takes effect.</p>
 <h2>Contact</h2>
 <p><code>beenToSupport@gmail.com</code>, Jeoh Lee, who runs BeenTo.</p>
-<p>Last updated: December 3, 2026</p>
+<p>Last updated: December 14, 2026</p>
 </main></body></html>
